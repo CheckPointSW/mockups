@@ -12,7 +12,7 @@
     "@dome9/cp-icons": "github:dome9/cp-icons",
     "ag-grid-community": "^26.0.0",
     "ag-grid-vue3": "^26.0.0",
-    "express": "^4.17.1",
+    "express": "^4.22.2",
     "highcharts-vue": "^1.4.0",
     "open-in-editor": "^2.2.0",
     "puppeteer-cluster": "^0.22.0",
