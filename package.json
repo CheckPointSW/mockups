@@ -23,7 +23,7 @@
     "@vue/compiler-sfc": "^3.0.5",
     "autoprefixer": "^10.2.6",
     "berries": "git+https://git@github.com:dome9/berries.git",
-    "postcss": "^8.3.5",
+    "postcss": "^8.5.18",
     "postcss-cssstats": "^1.0.0",
     "postcss-deadcss": "^1.0.0",
     "postcss-import": "^14.0.2",
